@@ -1,0 +1,4 @@
+Pesquisa feita em 2026-12-29
+Programa: blastp 2.12.0+ (matriz BLOSUM62, parâmetros por omissão, E-value até 10)
+Swiss-Prot: UniProt 2026_04 (576073 sequências)
+PDB: pdb_seqres.txt de 2026-12-18 (1134905 cadeias de proteína)

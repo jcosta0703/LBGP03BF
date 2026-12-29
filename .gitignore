@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Bases de dados do BLAST local (grandes; o notebook 02 descarrega-as)
+dados/blast/bd/

@@ -33,12 +33,19 @@ sem o escrever no código: `export NCBI_EMAIL="..."` (Windows: `set NCBI_EMAIL=.
 ## Conteúdo
 
 - `notebooks/01_obter_sequencias.ipynb`: obtém e verifica as sequências dos quatro genes.
+- `notebooks/02_blast_Tfu_2470.ipynb`: testa por BLAST se Tfu_2470 é uma esterase.
 - `dados/ncbi/` e `dados/uniprot/`: registos descarregados (cache).
 - `dados/sequencias/`: FASTA dos genes e das proteínas, e tabela resumo.
+- `dados/blast/`: resultados do BLAST (cache) e versões usadas.
 
-O notebook lê a cache quando ela existe. Para descarregar tudo de novo, apague `dados/`.
+Os notebooks leem a cache quando ela existe. Para descarregar tudo de novo, apague `dados/`
+e execute os notebooks por ordem.
+
+Só para repetir o BLAST é preciso instalar o
+[BLAST+](https://blast.ncbi.nlm.nih.gov/doc/blast-help/downloadblastdata.html)
+(`sudo apt install ncbi-blast+` ou `conda install -c bioconda blast`) e ter cerca de 2 GB livres.
 
 ## Uso de assistentes de IA
 
-O notebook 01 e a estrutura inicial do repositório foram escritos com o Claude (Anthropic).
+Os notebooks 01 e 02 e a estrutura inicial do repositório foram escritos com o Claude (Anthropic).
 Este uso deve constar da secção de Créditos do portfólio.
