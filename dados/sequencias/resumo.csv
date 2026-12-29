@@ -1,0 +1,5 @@
+locus_tag,nome,locus_tag_refseq,proteina_refseq,cadeia,dna_pb,proteina_aa,produto_refseq,proteina_genbank,produto_genbank,aa_genbank,uniprot,pfam
+Tfu_0882,TfCut1,TFU_RS04400,WP_016188393.1,-,906,301,cutinase/poly(ethylene terephthalate) hydrolase,AAZ54920.1,triacylglycerol lipase,319,Q47RJ7,PF12740 (PETase)
+Tfu_0883,TfCut2,TFU_RS04405,WP_011291330.1,-,906,301,cutinase/poly(ethylene terephthalate) hydrolase,AAZ54921.1,triacylglycerol lipase,301,Q47RJ6,PF12740 (PETase)
+Tfu_2427,TfCa,TFU_RS12065,WP_011292850.1,-,1494,497,carboxylesterase/lipase family protein,AAZ56460.1,putative carboxylesterase,497,Q47M62,PF00135 (COesterase)
+Tfu_2470,esterase,TFU_RS12280,WP_011292893.1,-,1521,506,GDSL-type esterase/lipase family protein,AAZ56503.1,"fibronectin, type III",506,A0A9P2T8I6,"PF00041 (fn3), PF13472 (Lipase_GDSL_2)"

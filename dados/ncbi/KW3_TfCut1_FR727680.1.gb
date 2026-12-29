@@ -1,0 +1,72 @@
+LOCUS       FR727680                 960 bp    DNA     linear   BCT 02-DEC-2010
+DEFINITION  Thermobifida fusca cut-1.KW3 gene for cutinase.
+ACCESSION   FR727680
+VERSION     FR727680.1
+KEYWORDS    .
+SOURCE      Thermobifida fusca
+  ORGANISM  Thermobifida fusca
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Streptosporangiales; Nocardiopsidaceae; Thermobifida.
+REFERENCE   1
+  AUTHORS   Wei,R.
+  TITLE     Cloning, expression and mutagenesis of cutinases isolated from
+            Thermobifida fusca KW3 and their applications for polyethylene
+            terephthalate hydrolysis
+  JOURNAL   Unpublished
+REFERENCE   2
+  AUTHORS   Wei,R., Oeser,T. and Zimmermann,W.
+  JOURNAL   Unpublished
+REFERENCE   3  (bases 1 to 960)
+  AUTHORS   Wei,R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (18-NOV-2010) Wei R., Department of Microbiology and
+            Bioprocess Technology, Institute of Biochemistry, University of
+            Leipzig, Johannisallee 21-23, Leipzig, D-04103, GERMANY
+FEATURES             Location/Qualifiers
+     source          1..960
+                     /organism="Thermobifida fusca"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:2021"
+     gene            1..960
+                     /gene="cut-1.KW3"
+     CDS             1..960
+                     /gene="cut-1.KW3"
+                     /EC_number="3.1.1.74"
+                     /citation=[1]
+                     /codon_start=1
+                     /transl_table=11
+                     /product="cutinase"
+                     /protein_id="CBY05529.1"
+                     /translation="MPPHAARPGPAQNRRGCAMAVMTPRRERSSLLSRALQVTAAAAT
+                     ALVTAVSLAAPAHAANPYERGPNPTDALLEARSGPFSVSEENVSRLGASGFGGGTIYY
+                     PRENNTYGAVAISPGYTGTQASVAWLGKRIASHGFVVITIDTITTLDQPDSRARQLNA
+                     ALDYMINDASSAVRSRIDSSRLAVMGHSMGGGGSLRLASQRPDLKAAIPLTPWHLNKN
+                     WSSVRVPTLIIGADLDTIAPVLTHARPFYNSLPTSISKAYLELDGATHFAPNIPNKII
+                     GKYSVAWLKRFVDNDTRYTQFLCPGPRDGLFGEVEEYRSTCPF"
+     sig_peptide     1..174
+                     /gene="cut-1.KW3"
+                     /citation=[1]
+     mat_peptide     175..957
+                     /gene="cut-1.KW3"
+                     /product="cutinase"
+                     /EC_number="3.1.1.74"
+                     /citation=[1]
+ORIGIN      
+        1 atgcccccgc atgcggcgcg gcccggccct gcacagaacc gaagaggatg tgcaatggct
+       61 gtgatgaccc cccgccggga gcgctcttcc ctgctctccc gagctctgca agtgacggct
+      121 gcggctgcca cagcgcttgt gaccgcggtc agcctggccg cccccgctca tgccgccaac
+      181 ccctacgagc gcggccccaa cccgaccgac gccctgctcg aagcccgcag cggccccttc
+      241 tccgtcagcg aggagaacgt ctcccggttg ggcgccagcg gcttcggcgg cggcaccatc
+      301 tactacccgc gggagaacaa cacctacggt gcggtggcga tctcccccgg ctacaccggc
+      361 acccaggcct ctgtcgcctg gctgggcaag cgcatcgcct cccacggctt cgtcgtcatc
+      421 accatcgaca ccatcaccac cctcgaccag ccggacagcc gggcccgcca gctcaacgcc
+      481 gcgctggact acatgatcaa cgacgcctcg tccgcggtgc gcagccggat cgacagcagc
+      541 cgactggcgg tcatgggcca ctccatgggc ggcggcggca gcctgcgtct ggcctcccag
+      601 cgtcccgacc tgaaggccgc catcccgctc accccgtggc acctcaacaa gaactggagc
+      661 agtgtgcggg ttcccaccct catcatcggt gctgacctgg acaccatcgc tccggtcctc
+      721 acccacgccc ggcccttcta caacagcctc ccgacctcga tcagcaaggc ctacctggag
+      781 ctggacggcg caacccactt cgccccgaac atccccaaca agatcatcgg caagtacagc
+      841 gtcgcctggc tcaagcggtt cgtcgacaac gacacccgct acacccagtt cctctgcccc
+      901 ggaccgcgcg acggactctt cggcgaggtc gaagagtacc gctccacctg ccccttctag
+//
+

@@ -1,0 +1,78 @@
+LOCUS       FN401519                1494 bp    DNA     linear   BCT 21-MAY-2010
+DEFINITION  Thermobifida fusca TfCa gene for carboxylesterase, strain KW3.
+ACCESSION   FN401519
+VERSION     FN401519.1
+KEYWORDS    .
+SOURCE      Thermobifida fusca
+  ORGANISM  Thermobifida fusca
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Streptosporangiales; Nocardiopsidaceae; Thermobifida.
+REFERENCE   1
+  AUTHORS   Oeser,T., Wei,R., Baumgarten,T., Billig,S., Follner,C. and
+            Zimmermann,W.
+  TITLE     High level expression of a hydrophobic poly(ethylene
+            terephthalate)-hydrolyzing carboxylesterase from Thermobifida fusca
+            KW3 in Escherichia coli BL21(DE3)
+  JOURNAL   J. Biotechnol. 146 (3), 100-104 (2010)
+   PUBMED   20156495
+REFERENCE   2  (bases 1 to 1494)
+  AUTHORS   Billig,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-JUN-2009) Department of Microbiology and Bioprocess
+            Technology, Institute of Biochemistry, University of Leipzig,
+            Johannisallee 21-23, D-04103 Leipzig, GERMANY
+FEATURES             Location/Qualifiers
+     source          1..1494
+                     /organism="Thermobifida fusca"
+                     /mol_type="genomic DNA"
+                     /strain="KW3"
+                     /db_xref="taxon:2021"
+     gene            1..1494
+                     /gene="TfCa"
+     CDS             1..1494
+                     /gene="TfCa"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="carboxylesterase"
+                     /protein_id="CAZ65068.1"
+                     /db_xref="GOA:C5JAB7"
+                     /db_xref="InterPro:IPR002018"
+                     /db_xref="InterPro:IPR019826"
+                     /db_xref="UniProtKB/TrEMBL:C5JAB7"
+                     /translation="MEIVIRTGSGDVRGSKENGIAVFRGIPYAEPPVGAHRFTAPRPP
+                     RPWDGVRDATEFSATAPRPPYPEAIGALLIERFIPGDDYLTLNVWTPDPNAVGLPVMV
+                     WIHGGAFTNGSGSEPVYDGAAFARDGVVFVSFNYRLGIIGFADLPDAPSNRGLLDQIA
+                     ALEWVRDNIARFGGDPGNVTVFGESAGAMSVCTLMATPRARGLFRRAILQSGAGNMAV
+                     AAEDATTIAAVIAHRLGVEPTAAALAHVPVAQLLDVQQQVAQEIQGAPDPAVWGERIA
+                     GGSVLLPFAPVIDGELLSQRPAEAIAGGAGHDVDLLFGTTTDEYRLFLAPTGLLPFIT
+                     SDYVTAHLAKSGLDADAAKAYTAEGRGEEPGDILASIITDQVFRIPALRIAESRVDAP
+                     ARTFGYEFAWRTPQLDGILGACHAVELPFVFRTLDRAASLVGTNPPEELAETVHNAWV
+                     RFATSGDPGWPAWNPETRSVMRFDHPVSEMVTDPYPATRALWDGVPL"
+ORIGIN      
+        1 gtggagatcg tgatcagaac cggctcgggc gacgtgcgag gaagcaaaga gaacgggatc
+       61 gcggtcttcc gcggaattcc ctacgctgag ccgcctgtcg gcgcccaccg ctttaccgca
+      121 ccccgcccgc cccgcccctg ggacggggta cgggacgcca ccgaattcag cgccaccgcg
+      181 ccccgcccgc cctaccccga agccatcggc gcgctgctca tcgaacggtt catcccgggg
+      241 gacgactacc tcacgctcaa cgtgtggacc ccggacccca acgccgtcgg cctgccggtc
+      301 atggtgtgga tccacggcgg ggcgttcacc aacggctccg gctcagaacc cgtctacgac
+      361 ggcgctgctt tcgcccgcga cggcgtcgtc ttcgtgagct tcaactaccg gctcggcatc
+      421 atcggcttcg ccgacctgcc cgacgctcct tccaaccggg gcctgcttga ccagatcgct
+      481 gccctggaat gggtgcgcga caacatcgcc cgcttcggcg gcgaccccgg caacgtcacc
+      541 gtgttcgggg aatccgcggg cgccatgagc gtgtgcaccc tcatggccac cccgcgagcc
+      601 cgcggcctgt tccgccgcgc catcctccag tcaggcgcag gcaacatggc agtggcagcc
+      661 gaagacgcca ccaccatcgc cgcagtgatc gcccaccggc tgggggtcga acccaccgcg
+      721 gcagccctcg cccacgttcc cgtcgcccag ctcctcgacg tccaacaaca ggtcgcccaa
+      781 gaaatccagg gagcccccga ccctgcagtg tggggggaac ggatcgccgg cggcagtgtc
+      841 ctgttgccct ttgcccccgt catcgacgga gaactcctct cccagcgccc cgcggaggcc
+      901 atcgccggcg gcgccggaca cgacgtcgac ctgctgttcg gcaccaccac cgacgaatac
+      961 cggctgttcc tcgcccccac cgggctgctg cccttcatca ccagcgacta cgtgaccgcc
+     1021 cacctcgcca agtccgggct ggacgcggac gccgccaagg cctacaccgc ggaaggacgc
+     1081 ggcgaagaac ccggcgacat cctcgcctcg atcatcaccg accaggtgtt ccgcatcccc
+     1141 gccctccgca tcgccgaatc ccgcgtcgac gcgcccgccc gcaccttcgg ctacgaattc
+     1201 gcctggcgca ctccgcagct cgacggaatc ctgggtgcct gccacgcggt cgagctcccc
+     1261 ttcgtgttcc gcaccctgga ccgggccgcc tccctcgtcg gcaccaaccc cccggaagag
+     1321 ctcgccgaga ccgtccacaa cgcctgggtg cgtttcgcta cctccggcga cccgggctgg
+     1381 cccgcatgga accccgaaac ccggtcggtc atgcgcttcg accaccccgt ctcggagatg
+     1441 gtcacggacc cgtaccccgc cacccgcgcc ctgtgggacg gggtgccgct gtag
+//
+
